@@ -30,14 +30,13 @@ src('Elisa M365',0,async()=>{const url=Y+'microsoft-365',p=await open(url,'alk\\
 src('Elisa Ring',0,async()=>{const url=Y+'ring-mobiilivaihde',p=await open(url,'€/kk'),m=/Ringin hinta alkaen (\d+,\d\d) €\/kk/.exec(await text(p));if(m)add('Elisa','cloud','Elisa Ring -puhelinvaihde','per käyttäjä, alkaen-hinta',N(m[1]),{},url);else problems.push('Elisa Ring: hintaa ei löytynyt')}),
 src('Elisa Yritystietoturva',0,async()=>{const url=Y+'yritystietoturva',p=await open(url,'Kuukausitilaus'),t=await text(p),k=t.slice(t.indexOf('Kuukausitilaus ('));let n=0;for(const m of k.slice(0,400).matchAll(/(\d+) laitteeseen: (\d+,\d\d) €\/kk/g)){n++;add('Elisa','cloud','Elisa Yritystietoturva, '+m[1]+' laitetta','kuukausitilaus',N(m[2]),{},url)}if(n<3)problems.push('Elisa Yritystietoturva: löytyi '+n+'/3')}),
 src('DNA lisäpalvelut',0,async()=>{const url=W+'liittymat/lisapalvelut',p=await open(url,'€/kk'),t=await text(p);let n=0;for(const [name,re] of [['DNA Selausturva','Selausturva DNA Selausturva estää'],['DNA Numerovahti','Numerovahti DNA Numerovahti varoittaa'],['DNA Multi-SIM','Multi-SIM DNA Multi-SIM -lisäpalvelun']]){const m=new RegExp(re+'.{0,1100}?Palvelu maksaa (\\d+,\\d\\d) €/kk/liittymä \\+ avausmaksu (\\d+(?:,\\d\\d)?) €').exec(t);if(m){n++;add('DNA','addon',name,name==='DNA Multi-SIM'?'rinnakkaisliittymä':'sisältyy DNA Business Varma -liittymiin',N(m[1]),{fee:N(m[2])},url)}}if(n<3)problems.push('DNA lisäpalvelut: löytyi '+n+'/3')}),
-// DNA:n liittymähinnat tulevat upotetusta tilauspalvelusta, joka vaihtaa itsekseen puhelin- ja laajakaistalistan välillä.
-// Siksi kehystä luetaan, kunnes molemmat listat on nähty, ja tuotteet tunnistetaan nimestä.
-src('DNA liittymät',0,async()=>{const L='https://www.dna.fi/yrityksille/liittymat/',seen={};const p=await c.newPage();
- await p.goto(L+'nettiliittymat/liikkuva-laajakaista',{waitUntil:'domcontentloaded',timeout:30000});
- for(let i=0;i<200&&!(seen.mobile&&seen.mbb);i++){const f=p.frames().find(x=>x.url().includes('vaihtokapula'));const t=f?(await f.evaluate(()=>document.body.innerText).catch(()=>'')).replace(/\s+/g,' '):'';
-  for(const [cat,re] of [['mobile','DNA Business (?:Varma|Rajaton) 5G \\d+M'],['mbb','DNA Liikkuva laajakaista (?:EU )?5G \\d+M']]){const k=t.split(new RegExp('(?='+re+')')).filter(x=>new RegExp('^'+re).test(x)&&/€\/kk.*Lisää ostoskoriin/.test(x));if(!seen[cat]&&k.length>=3)seen[cat]=k}
-  await p.waitForTimeout(150)}
- await p.close();
+// DNA:n liittymähinnat tulevat upotetusta tilauspalvelusta. Se voi vaihtaa itsekseen puhelin- ja laajakaistalistan välillä,
+// joten kumpikin sivu avataan omassa istunnossaan ja luetaan, kunnes oikean niminen lista on näkynyt.
+src('DNA liittymät',0,async()=>{const L='https://www.dna.fi/yrityksille/liittymat/',seen={};
+ await Promise.all([['mobile','puhelinliittymat','DNA Business (?:Varma|Rajaton) 5G \\d+M'],['mbb','nettiliittymat/liikkuva-laajakaista','DNA Liikkuva laajakaista (?:EU )?5G \\d+M']].map(async([cat,path,re])=>{const x=await c.browser().newContext({locale:'fi-FI'}),p=await x.newPage();
+  try{await p.goto(L+path,{waitUntil:'domcontentloaded',timeout:30000});
+   for(let i=0;i<200&&!seen[cat];i++){const f=p.frames().find(x=>x.url().includes('vaihtokapula'));const t=f?(await f.evaluate(()=>document.body.innerText).catch(()=>'')).replace(/\s+/g,' '):'';
+    const k=t.split(new RegExp('(?='+re+')')).filter(x=>new RegExp('^'+re).test(x)&&/€\/kk.*Lisää ostoskoriin/.test(x));if(k.length>=3)seen[cat]=k;else await p.waitForTimeout(150)}}finally{await x.close()}}));
  const e=/Tilaa puhelinliittymät tarjoushintaan!(.{0,400})/.exec(await text(await open(W.replace(/\/$/,''),'Puhelinliittymät'))),offer=e?e[1]:'';
  for(const cat of ['mobile','mbb'])for(const x of seen[cat]||[]){const name=/^DNA .*? 5G \d+M/.exec(x)[0].replace('Business ',''),m=/(\d+,\d\d) €\/kk(?:\/(\d+) kk)?/.exec(x),g=/(\d+) ?kk määräajan jälkeen (\d+,\d\d)/.exec(x),v=/voimassa (\d+\.\d+\.\d{4}) asti/.exec(x);
   add('DNA',cat,name,/5G (\d+)M/.exec(name)[1]+' Mbit/s',N(m[1]),{months:g?+g[1]:0,after:g?N(g[2]):0,...(offer.includes(name.slice(4)+' '+m[1])?{fee:fee(offer)}:{}),term:m[2]?m[2]+' kk sopimus'+(v?', tarjous '+v[1]+' asti':''):''},L+(cat==='mobile'?'puhelinliittymat':'nettiliittymat/liikkuva-laajakaista'))}
