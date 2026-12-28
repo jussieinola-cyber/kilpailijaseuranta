@@ -1,47 +1,7 @@
 {
- "checked": "2026-12-28T09:36:03.743Z",
+ "checked": "2026-12-28T09:37:13.487Z",
  "problems": [],
  "plans": [
-  {
-   "id": "dna-cloud-dna-microsoft-365-business-basic",
-   "op": "DNA",
-   "cat": "cloud",
-   "name": "DNA Microsoft 365 Business Basic",
-   "speed": "per käyttäjä, alkaen-hinta, avaus alk. 50 €",
-   "price": 6.37,
-   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/microsoft-365",
-   "term": "12 kk tilausjakso"
-  },
-  {
-   "id": "dna-cloud-dna-microsoft-365-business-standard",
-   "op": "DNA",
-   "cat": "cloud",
-   "name": "DNA Microsoft 365 Business Standard",
-   "speed": "per käyttäjä, alkaen-hinta, avaus alk. 50 €",
-   "price": 12.74,
-   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/microsoft-365",
-   "term": "12 kk tilausjakso"
-  },
-  {
-   "id": "dna-cloud-dna-microsoft-365-business-premium",
-   "op": "DNA",
-   "cat": "cloud",
-   "name": "DNA Microsoft 365 Business Premium",
-   "speed": "per käyttäjä, alkaen-hinta, avaus alk. 50 €",
-   "price": 20.01,
-   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/microsoft-365",
-   "term": "12 kk tilausjakso"
-  },
-  {
-   "id": "dna-cloud-dna-microsoft-365-apps-for-business",
-   "op": "DNA",
-   "cat": "cloud",
-   "name": "DNA Microsoft 365 Apps for Business",
-   "speed": "per käyttäjä, alkaen-hinta, avaus alk. 50 €",
-   "price": 11.55,
-   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/microsoft-365",
-   "term": "12 kk tilausjakso"
-  },
   {
    "id": "dna-addon-dna-selausturva",
    "op": "DNA",
@@ -101,6 +61,46 @@
    "price": 21.1,
    "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
    "term": "sopimushinta"
+  },
+  {
+   "id": "dna-cloud-dna-microsoft-365-business-basic",
+   "op": "DNA",
+   "cat": "cloud",
+   "name": "DNA Microsoft 365 Business Basic",
+   "speed": "per käyttäjä, alkaen-hinta, avaus alk. 50 €",
+   "price": 6.37,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/microsoft-365",
+   "term": "12 kk tilausjakso"
+  },
+  {
+   "id": "dna-cloud-dna-microsoft-365-business-standard",
+   "op": "DNA",
+   "cat": "cloud",
+   "name": "DNA Microsoft 365 Business Standard",
+   "speed": "per käyttäjä, alkaen-hinta, avaus alk. 50 €",
+   "price": 12.74,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/microsoft-365",
+   "term": "12 kk tilausjakso"
+  },
+  {
+   "id": "dna-cloud-dna-microsoft-365-business-premium",
+   "op": "DNA",
+   "cat": "cloud",
+   "name": "DNA Microsoft 365 Business Premium",
+   "speed": "per käyttäjä, alkaen-hinta, avaus alk. 50 €",
+   "price": 20.01,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/microsoft-365",
+   "term": "12 kk tilausjakso"
+  },
+  {
+   "id": "dna-cloud-dna-microsoft-365-apps-for-business",
+   "op": "DNA",
+   "cat": "cloud",
+   "name": "DNA Microsoft 365 Apps for Business",
+   "speed": "per käyttäjä, alkaen-hinta, avaus alk. 50 €",
+   "price": 11.55,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/microsoft-365",
+   "term": "12 kk tilausjakso"
   },
   {
    "id": "dna-mobile-dna-varma-5g-1000m",
@@ -189,13 +189,15 @@
    "url": "https://www.dna.fi/yrityksille/liittymat/nettiliittymat/liikkuva-laajakaista"
   },
   {
-   "id": "elisa-cloud-elisa-ring-puhelinvaihde",
+   "id": "elisa-office-elisa-netti-basic-kuitu",
    "op": "Elisa",
-   "cat": "cloud",
-   "name": "Elisa Ring -puhelinvaihde",
-   "speed": "per käyttäjä, alkaen-hinta",
-   "price": 8.9,
-   "url": "https://yrityksille.elisa.fi/ring-mobiilivaihde"
+   "cat": "office",
+   "name": "Elisa Netti Basic (kuitu)",
+   "speed": "1/1 Gbit/s",
+   "price": 159,
+   "url": "https://yrityksille.elisa.fi/netti-pienelle-yritykselle",
+   "norm": 250,
+   "term": "36 kk sopimus"
   },
   {
    "id": "elisa-cloud-microsoft-365-business-basic",
@@ -243,17 +245,6 @@
    "url": "https://yrityksille.elisa.fi/microsoft-365"
   },
   {
-   "id": "elisa-office-elisa-netti-basic-kuitu",
-   "op": "Elisa",
-   "cat": "office",
-   "name": "Elisa Netti Basic (kuitu)",
-   "speed": "1/1 Gbit/s",
-   "price": 159,
-   "url": "https://yrityksille.elisa.fi/netti-pienelle-yritykselle",
-   "norm": 250,
-   "term": "36 kk sopimus"
-  },
-  {
    "id": "elisa-office-elisa-netti-lite",
    "op": "Elisa",
    "cat": "office",
@@ -288,6 +279,15 @@
    "speed": "kuukausitilaus",
    "price": 18.7,
    "url": "https://yrityksille.elisa.fi/yritystietoturva"
+  },
+  {
+   "id": "elisa-cloud-elisa-ring-puhelinvaihde",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Elisa Ring -puhelinvaihde",
+   "speed": "per käyttäjä, alkaen-hinta",
+   "price": 8.9,
+   "url": "https://yrityksille.elisa.fi/ring-mobiilivaihde"
   },
   {
    "id": "elisa-iot-elisa-laitenetti-5g",
@@ -571,6 +571,43 @@
    "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/m2m"
   },
   {
+   "id": "telia-mbb-telia-sujuva-5g-netti-premium",
+   "op": "Telia",
+   "cat": "mbb",
+   "name": "Telia Sujuva 5G Netti Premium",
+   "speed": "1000 Mbit/s",
+   "price": 46.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista"
+  },
+  {
+   "id": "telia-mbb-telia-sujuva-5g-netti-600m",
+   "op": "Telia",
+   "cat": "mbb",
+   "name": "Telia Sujuva 5G Netti 600M",
+   "speed": "600 Mbit/s",
+   "price": 37.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista"
+  },
+  {
+   "id": "telia-mbb-telia-sujuva-5g-netti-300m",
+   "op": "Telia",
+   "cat": "mbb",
+   "name": "Telia Sujuva 5G Netti 300M",
+   "speed": "300 Mbit/s",
+   "price": 33.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista"
+  },
+  {
+   "id": "telia-mbb-telia-sujuva-5g-netti-100m",
+   "op": "Telia",
+   "cat": "mbb",
+   "name": "Telia Sujuva 5G Netti 100M",
+   "speed": "100 Mbit/s",
+   "price": 21.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista",
+   "norm": 27.99
+  },
+  {
    "id": "telia-mobile-telia-sujuva-5g-premium",
    "op": "Telia",
    "cat": "mobile",
@@ -615,43 +652,6 @@
    "speed": "10 Mbit/s",
    "price": 27.99,
    "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
-  },
-  {
-   "id": "telia-mbb-telia-sujuva-5g-netti-premium",
-   "op": "Telia",
-   "cat": "mbb",
-   "name": "Telia Sujuva 5G Netti Premium",
-   "speed": "1000 Mbit/s",
-   "price": 46.99,
-   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista"
-  },
-  {
-   "id": "telia-mbb-telia-sujuva-5g-netti-600m",
-   "op": "Telia",
-   "cat": "mbb",
-   "name": "Telia Sujuva 5G Netti 600M",
-   "speed": "600 Mbit/s",
-   "price": 37.99,
-   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista"
-  },
-  {
-   "id": "telia-mbb-telia-sujuva-5g-netti-300m",
-   "op": "Telia",
-   "cat": "mbb",
-   "name": "Telia Sujuva 5G Netti 300M",
-   "speed": "300 Mbit/s",
-   "price": 33.99,
-   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista"
-  },
-  {
-   "id": "telia-mbb-telia-sujuva-5g-netti-100m",
-   "op": "Telia",
-   "cat": "mbb",
-   "name": "Telia Sujuva 5G Netti 100M",
-   "speed": "100 Mbit/s",
-   "price": 21.99,
-   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista",
-   "norm": 27.99
   }
  ],
  "news": [
