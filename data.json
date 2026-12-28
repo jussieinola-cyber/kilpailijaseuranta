@@ -1,37 +1,7 @@
 {
- "checked": "2026-12-28T08:11:40.796Z",
+ "checked": "2026-12-28T08:37:07.114Z",
  "problems": [],
  "plans": [
-  {
-   "id": "dna-cloud-google-workspace-business-starter",
-   "op": "DNA",
-   "cat": "cloud",
-   "name": "Google Workspace Business Starter",
-   "speed": "per käyttäjä, joustava 8,10 €/kk",
-   "price": 6.8,
-   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
-   "term": "sopimushinta"
-  },
-  {
-   "id": "dna-cloud-google-workspace-business-standard",
-   "op": "DNA",
-   "cat": "cloud",
-   "name": "Google Workspace Business Standard",
-   "speed": "per käyttäjä, joustava 16,20 €/kk",
-   "price": 13.6,
-   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
-   "term": "sopimushinta"
-  },
-  {
-   "id": "dna-cloud-google-workspace-business-plus",
-   "op": "DNA",
-   "cat": "cloud",
-   "name": "Google Workspace Business Plus",
-   "speed": "per käyttäjä, joustava 25,30 €/kk",
-   "price": 21.1,
-   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
-   "term": "sopimushinta"
-  },
   {
    "id": "dna-addon-dna-selausturva",
    "op": "DNA",
@@ -63,42 +33,34 @@
    "fee": 2
   },
   {
-   "id": "elisa-office-elisa-netti-basic-kuitu",
-   "op": "Elisa",
-   "cat": "office",
-   "name": "Elisa Netti Basic (kuitu)",
-   "speed": "1/1 Gbit/s",
-   "price": 159,
-   "url": "https://yrityksille.elisa.fi/netti-pienelle-yritykselle",
-   "norm": 250,
-   "term": "36 kk sopimus"
+   "id": "dna-cloud-google-workspace-business-starter",
+   "op": "DNA",
+   "cat": "cloud",
+   "name": "Google Workspace Business Starter",
+   "speed": "per käyttäjä, joustava 8,10 €/kk",
+   "price": 6.8,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
+   "term": "sopimushinta"
   },
   {
-   "id": "elisa-cloud-elisa-yritystietoturva-3-laitetta",
-   "op": "Elisa",
+   "id": "dna-cloud-google-workspace-business-standard",
+   "op": "DNA",
    "cat": "cloud",
-   "name": "Elisa Yritystietoturva, 3 laitetta",
-   "speed": "kuukausitilaus",
-   "price": 10.9,
-   "url": "https://yrityksille.elisa.fi/yritystietoturva"
+   "name": "Google Workspace Business Standard",
+   "speed": "per käyttäjä, joustava 16,20 €/kk",
+   "price": 13.6,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
+   "term": "sopimushinta"
   },
   {
-   "id": "elisa-cloud-elisa-yritystietoturva-6-laitetta",
-   "op": "Elisa",
+   "id": "dna-cloud-google-workspace-business-plus",
+   "op": "DNA",
    "cat": "cloud",
-   "name": "Elisa Yritystietoturva, 6 laitetta",
-   "speed": "kuukausitilaus",
-   "price": 12.8,
-   "url": "https://yrityksille.elisa.fi/yritystietoturva"
-  },
-  {
-   "id": "elisa-cloud-elisa-yritystietoturva-15-laitetta",
-   "op": "Elisa",
-   "cat": "cloud",
-   "name": "Elisa Yritystietoturva, 15 laitetta",
-   "speed": "kuukausitilaus",
-   "price": 18.7,
-   "url": "https://yrityksille.elisa.fi/yritystietoturva"
+   "name": "Google Workspace Business Plus",
+   "speed": "per käyttäjä, joustava 25,30 €/kk",
+   "price": 21.1,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
+   "term": "sopimushinta"
   },
   {
    "id": "elisa-cloud-elisa-ring-puhelinvaihde",
@@ -108,6 +70,15 @@
    "speed": "per käyttäjä, alkaen-hinta",
    "price": 8.9,
    "url": "https://yrityksille.elisa.fi/ring-mobiilivaihde"
+  },
+  {
+   "id": "elisa-office-elisa-netti-lite",
+   "op": "Elisa",
+   "cat": "office",
+   "name": "Elisa Netti Lite",
+   "speed": "alkaen-hinta, sisältää reitittimen",
+   "price": 29.9,
+   "url": "https://yrityksille.elisa.fi/netti-pieneen-toimistoon"
   },
   {
    "id": "elisa-cloud-microsoft-365-business-basic",
@@ -155,13 +126,42 @@
    "url": "https://yrityksille.elisa.fi/microsoft-365"
   },
   {
-   "id": "elisa-office-elisa-netti-lite",
+   "id": "elisa-office-elisa-netti-basic-kuitu",
    "op": "Elisa",
    "cat": "office",
-   "name": "Elisa Netti Lite",
-   "speed": "alkaen-hinta, sisältää reitittimen",
-   "price": 29.9,
-   "url": "https://yrityksille.elisa.fi/netti-pieneen-toimistoon"
+   "name": "Elisa Netti Basic (kuitu)",
+   "speed": "1/1 Gbit/s",
+   "price": 159,
+   "url": "https://yrityksille.elisa.fi/netti-pienelle-yritykselle",
+   "norm": 250,
+   "term": "36 kk sopimus"
+  },
+  {
+   "id": "elisa-cloud-elisa-yritystietoturva-3-laitetta",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Elisa Yritystietoturva, 3 laitetta",
+   "speed": "kuukausitilaus",
+   "price": 10.9,
+   "url": "https://yrityksille.elisa.fi/yritystietoturva"
+  },
+  {
+   "id": "elisa-cloud-elisa-yritystietoturva-6-laitetta",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Elisa Yritystietoturva, 6 laitetta",
+   "speed": "kuukausitilaus",
+   "price": 12.8,
+   "url": "https://yrityksille.elisa.fi/yritystietoturva"
+  },
+  {
+   "id": "elisa-cloud-elisa-yritystietoturva-15-laitetta",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Elisa Yritystietoturva, 15 laitetta",
+   "speed": "kuukausitilaus",
+   "price": 18.7,
+   "url": "https://yrityksille.elisa.fi/yritystietoturva"
   },
   {
    "id": "elisa-mobile-elisa-yrityspuhe-plus",
@@ -391,6 +391,52 @@
    "fee": 8.99
   },
   {
+   "id": "telia-mobile-telia-sujuva-5g-premium",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Sujuva 5G Premium",
+   "speed": "1000 Mbit/s",
+   "price": 49.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
+  },
+  {
+   "id": "telia-mobile-telia-sujuva-5g-750m",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Sujuva 5G 750M",
+   "speed": "750 Mbit/s",
+   "price": 42.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
+  },
+  {
+   "id": "telia-mobile-telia-sujuva-5g-300m",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Sujuva 5G 300M",
+   "speed": "300 Mbit/s",
+   "price": 36.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
+  },
+  {
+   "id": "telia-mobile-telia-sujuva-5g-150m",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Sujuva 5G 150M",
+   "speed": "150 Mbit/s",
+   "price": 26.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat",
+   "norm": 32.99
+  },
+  {
+   "id": "telia-mobile-telia-business-10m",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Business 10M",
+   "speed": "10 Mbit/s",
+   "price": 27.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
+  },
+  {
    "id": "telia-iot-telia-m2m-xl-100m",
    "op": "Telia",
    "cat": "iot",
@@ -480,52 +526,6 @@
    "price": 21.99,
    "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista",
    "norm": 27.99
-  },
-  {
-   "id": "telia-mobile-telia-sujuva-5g-premium",
-   "op": "Telia",
-   "cat": "mobile",
-   "name": "Telia Sujuva 5G Premium",
-   "speed": "1000 Mbit/s",
-   "price": 49.99,
-   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
-  },
-  {
-   "id": "telia-mobile-telia-sujuva-5g-750m",
-   "op": "Telia",
-   "cat": "mobile",
-   "name": "Telia Sujuva 5G 750M",
-   "speed": "750 Mbit/s",
-   "price": 42.99,
-   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
-  },
-  {
-   "id": "telia-mobile-telia-sujuva-5g-300m",
-   "op": "Telia",
-   "cat": "mobile",
-   "name": "Telia Sujuva 5G 300M",
-   "speed": "300 Mbit/s",
-   "price": 36.99,
-   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
-  },
-  {
-   "id": "telia-mobile-telia-sujuva-5g-150m",
-   "op": "Telia",
-   "cat": "mobile",
-   "name": "Telia Sujuva 5G 150M",
-   "speed": "150 Mbit/s",
-   "price": 26.99,
-   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat",
-   "norm": 32.99
-  },
-  {
-   "id": "telia-mobile-telia-business-10m",
-   "op": "Telia",
-   "cat": "mobile",
-   "name": "Telia Business 10M",
-   "speed": "10 Mbit/s",
-   "price": 27.99,
-   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
   }
  ],
  "news": [
