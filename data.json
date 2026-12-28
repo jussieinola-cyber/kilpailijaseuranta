@@ -1,29 +1,7 @@
 {
- "checked": "2026-12-28T09:28:26.770Z",
+ "checked": "2026-12-28T09:33:20.154Z",
  "problems": [],
  "plans": [
-  {
-   "id": "dna-mobile-dna-varma-5g-300m",
-   "op": "DNA",
-   "cat": "mobile",
-   "name": "DNA Varma 5G 300M",
-   "speed": "300 Mbit/s",
-   "price": 24.95,
-   "url": "https://www.dna.fi/yrityksille",
-   "fee": 8.9,
-   "term": "24 kk sopimus, tarjous 31.12.2026 asti"
-  },
-  {
-   "id": "dna-mobile-dna-varma-5g-600m",
-   "op": "DNA",
-   "cat": "mobile",
-   "name": "DNA Varma 5G 600M",
-   "speed": "600 Mbit/s",
-   "price": 28.95,
-   "url": "https://www.dna.fi/yrityksille",
-   "fee": 8.9,
-   "term": "24 kk sopimus, tarjous 31.12.2026 asti"
-  },
   {
    "id": "dna-cloud-google-workspace-business-starter",
    "op": "DNA",
@@ -53,36 +31,6 @@
    "price": 21.1,
    "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
    "term": "sopimushinta"
-  },
-  {
-   "id": "dna-addon-dna-selausturva",
-   "op": "DNA",
-   "cat": "addon",
-   "name": "DNA Selausturva",
-   "speed": "sisältyy DNA Business Varma -liittymiin",
-   "price": 2.9,
-   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
-   "fee": 5
-  },
-  {
-   "id": "dna-addon-dna-numerovahti",
-   "op": "DNA",
-   "cat": "addon",
-   "name": "DNA Numerovahti",
-   "speed": "sisältyy DNA Business Varma -liittymiin",
-   "price": 4.5,
-   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
-   "fee": 5
-  },
-  {
-   "id": "dna-addon-dna-multi-sim",
-   "op": "DNA",
-   "cat": "addon",
-   "name": "DNA Multi-SIM",
-   "speed": "rinnakkaisliittymä",
-   "price": 7.9,
-   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
-   "fee": 2
   },
   {
    "id": "dna-cloud-dna-microsoft-365-business-basic",
@@ -123,6 +71,122 @@
    "price": 11.55,
    "url": "https://www.dna.fi/yrityksille/toimistoviestinta/microsoft-365",
    "term": "12 kk tilausjakso"
+  },
+  {
+   "id": "dna-addon-dna-selausturva",
+   "op": "DNA",
+   "cat": "addon",
+   "name": "DNA Selausturva",
+   "speed": "sisältyy DNA Business Varma -liittymiin",
+   "price": 2.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
+   "fee": 5
+  },
+  {
+   "id": "dna-addon-dna-numerovahti",
+   "op": "DNA",
+   "cat": "addon",
+   "name": "DNA Numerovahti",
+   "speed": "sisältyy DNA Business Varma -liittymiin",
+   "price": 4.5,
+   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
+   "fee": 5
+  },
+  {
+   "id": "dna-addon-dna-multi-sim",
+   "op": "DNA",
+   "cat": "addon",
+   "name": "DNA Multi-SIM",
+   "speed": "rinnakkaisliittymä",
+   "price": 7.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
+   "fee": 2
+  },
+  {
+   "id": "dna-mobile-dna-varma-5g-1000m",
+   "op": "DNA",
+   "cat": "mobile",
+   "name": "DNA Varma 5G 1000M",
+   "speed": "1000 Mbit/s",
+   "price": 45.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/puhelinliittymat"
+  },
+  {
+   "id": "dna-mobile-dna-varma-5g-300m",
+   "op": "DNA",
+   "cat": "mobile",
+   "name": "DNA Varma 5G 300M",
+   "speed": "300 Mbit/s",
+   "price": 24.95,
+   "url": "https://www.dna.fi/yrityksille/liittymat/puhelinliittymat",
+   "months": 24,
+   "after": 35.9,
+   "fee": 8.9,
+   "term": "24 kk sopimus, tarjous 31.12.2026 asti"
+  },
+  {
+   "id": "dna-mobile-dna-varma-5g-600m",
+   "op": "DNA",
+   "cat": "mobile",
+   "name": "DNA Varma 5G 600M",
+   "speed": "600 Mbit/s",
+   "price": 28.95,
+   "url": "https://www.dna.fi/yrityksille/liittymat/puhelinliittymat",
+   "months": 24,
+   "after": 40.9,
+   "fee": 8.9,
+   "term": "24 kk sopimus, tarjous 31.12.2026 asti"
+  },
+  {
+   "id": "dna-mobile-dna-rajaton-5g-100m",
+   "op": "DNA",
+   "cat": "mobile",
+   "name": "DNA Rajaton 5G 100M",
+   "speed": "100 Mbit/s",
+   "price": 28.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/puhelinliittymat"
+  },
+  {
+   "id": "dna-mbb-dna-liikkuva-laajakaista-eu-5g-1000m",
+   "op": "DNA",
+   "cat": "mbb",
+   "name": "DNA Liikkuva laajakaista EU 5G 1000M",
+   "speed": "1000 Mbit/s",
+   "price": 29.95,
+   "url": "https://www.dna.fi/yrityksille/liittymat/nettiliittymat/liikkuva-laajakaista",
+   "months": 12,
+   "after": 40.9,
+   "term": "12 kk sopimus, tarjous 31.12.2026 asti"
+  },
+  {
+   "id": "dna-mbb-dna-liikkuva-laajakaista-eu-5g-600m",
+   "op": "DNA",
+   "cat": "mbb",
+   "name": "DNA Liikkuva laajakaista EU 5G 600M",
+   "speed": "600 Mbit/s",
+   "price": 35.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/nettiliittymat/liikkuva-laajakaista"
+  },
+  {
+   "id": "dna-mbb-dna-liikkuva-laajakaista-5g-300m",
+   "op": "DNA",
+   "cat": "mbb",
+   "name": "DNA Liikkuva laajakaista 5G 300M",
+   "speed": "300 Mbit/s",
+   "price": 21.95,
+   "url": "https://www.dna.fi/yrityksille/liittymat/nettiliittymat/liikkuva-laajakaista",
+   "months": 12,
+   "after": 29.9,
+   "term": "12 kk sopimus, tarjous 31.12.2026 asti"
+  },
+  {
+   "id": "dna-mbb-dna-liikkuva-laajakaista-5g-150m",
+   "op": "DNA",
+   "cat": "mbb",
+   "name": "DNA Liikkuva laajakaista 5G 150M",
+   "speed": "150 Mbit/s",
+   "price": 28.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/nettiliittymat/liikkuva-laajakaista"
   },
   {
    "id": "elisa-office-elisa-netti-basic-kuitu",
@@ -181,6 +245,15 @@
    "url": "https://yrityksille.elisa.fi/microsoft-365"
   },
   {
+   "id": "elisa-office-elisa-netti-lite",
+   "op": "Elisa",
+   "cat": "office",
+   "name": "Elisa Netti Lite",
+   "speed": "alkaen-hinta, sisältää reitittimen",
+   "price": 29.9,
+   "url": "https://yrityksille.elisa.fi/netti-pieneen-toimistoon"
+  },
+  {
    "id": "elisa-cloud-elisa-ring-puhelinvaihde",
    "op": "Elisa",
    "cat": "cloud",
@@ -215,15 +288,6 @@
    "speed": "kuukausitilaus",
    "price": 18.7,
    "url": "https://yrityksille.elisa.fi/yritystietoturva"
-  },
-  {
-   "id": "elisa-office-elisa-netti-lite",
-   "op": "Elisa",
-   "cat": "office",
-   "name": "Elisa Netti Lite",
-   "speed": "alkaen-hinta, sisältää reitittimen",
-   "price": 29.9,
-   "url": "https://yrityksille.elisa.fi/netti-pieneen-toimistoon"
   },
   {
    "id": "elisa-mobile-elisa-yrityspuhe-plus",
@@ -270,50 +334,6 @@
    "price": 14.99,
    "url": "https://yrityksille.elisa.fi/yritysliittymat",
    "fee": 8.99,
-   "term": "ei määräaikaa"
-  },
-  {
-   "id": "elisa-iot-elisa-laitenetti-5g",
-   "op": "Elisa",
-   "cat": "iot",
-   "name": "Elisa Laitenetti 5G",
-   "speed": "50 Mbit/s",
-   "price": 23.95,
-   "url": "https://yrityksille.elisa.fi/laitenetti",
-   "fee": 4.11,
-   "term": "ei määräaikaa"
-  },
-  {
-   "id": "elisa-iot-elisa-laitenetti-s",
-   "op": "Elisa",
-   "cat": "iot",
-   "name": "Elisa Laitenetti S",
-   "speed": "256 kbit/s",
-   "price": 3.91,
-   "url": "https://yrityksille.elisa.fi/laitenetti",
-   "fee": 4.11,
-   "term": "ei määräaikaa"
-  },
-  {
-   "id": "elisa-iot-elisa-laitenetti-m",
-   "op": "Elisa",
-   "cat": "iot",
-   "name": "Elisa Laitenetti M",
-   "speed": "256 kbit/s",
-   "price": 6.93,
-   "url": "https://yrityksille.elisa.fi/laitenetti",
-   "fee": 4.11,
-   "term": "ei määräaikaa"
-  },
-  {
-   "id": "elisa-iot-elisa-laitenetti-l",
-   "op": "Elisa",
-   "cat": "iot",
-   "name": "Elisa Laitenetti L",
-   "speed": "512 kbit/s",
-   "price": 8.94,
-   "url": "https://yrityksille.elisa.fi/laitenetti",
-   "fee": 4.11,
    "term": "ei määräaikaa"
   },
   {
@@ -381,6 +401,50 @@
    "price": 16.32,
    "url": "https://yrityksille.elisa.fi/mobiililaajakaista",
    "fee": 8.99,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-iot-elisa-laitenetti-5g",
+   "op": "Elisa",
+   "cat": "iot",
+   "name": "Elisa Laitenetti 5G",
+   "speed": "50 Mbit/s",
+   "price": 23.95,
+   "url": "https://yrityksille.elisa.fi/laitenetti",
+   "fee": 4.11,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-iot-elisa-laitenetti-s",
+   "op": "Elisa",
+   "cat": "iot",
+   "name": "Elisa Laitenetti S",
+   "speed": "256 kbit/s",
+   "price": 3.91,
+   "url": "https://yrityksille.elisa.fi/laitenetti",
+   "fee": 4.11,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-iot-elisa-laitenetti-m",
+   "op": "Elisa",
+   "cat": "iot",
+   "name": "Elisa Laitenetti M",
+   "speed": "256 kbit/s",
+   "price": 6.93,
+   "url": "https://yrityksille.elisa.fi/laitenetti",
+   "fee": 4.11,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-iot-elisa-laitenetti-l",
+   "op": "Elisa",
+   "cat": "iot",
+   "name": "Elisa Laitenetti L",
+   "speed": "512 kbit/s",
+   "price": 8.94,
+   "url": "https://yrityksille.elisa.fi/laitenetti",
+   "fee": 4.11,
    "term": "ei määräaikaa"
   },
   {
