@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fi"><head><meta charset="utf-8"><title>Kilpailijaseuranta</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#eef2f2);--mut:light-dark(#555d63,#a5b1b4);--rule:light-dark(#d5d9da,#2c383b);--teal:light-dark(#0b5d63,#6cc5c9);--on:light-dark(#fff,#0d1416);--dna:light-dark(#d1127a,#ff6db5);--elisa:light-dark(#0a5fc4,#6eb0ff);--telia:light-dark(#7a1fd0,#c08bff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+header,section{padding:clamp(24px,4vw,48px) max(16px,5vw);max-width:1360px;margin:auto}
+section{border-top:1px solid var(--rule)}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.1;margin:0 0 12px}
+h1{font-size:clamp(34px,5vw,50px)}h2{font-size:28px}h3{font-size:17px;margin:4px 0}
+p{margin:0;max-width:70ch}small,.mut{color:var(--mut);font-size:14px}a{color:var(--teal)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+button,input{font:inherit;min-height:44px;border:1px solid var(--rule);background:transparent;color:inherit;padding:8px 14px;border-radius:4px}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--teal);color:var(--on);border-color:var(--teal)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}input{flex:1 1 200px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--rule);align-items:center}
+.track{display:flex;align-items:center;gap:10px}.track i{height:22px;background:var(--c);flex:none}.track b{white-space:nowrap}
+.op{color:var(--c);font-weight:600}.DNA{--c:var(--dna)}.Elisa{--c:var(--elisa)}.Telia{--c:var(--telia)}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px}
+.empty{padding:28px 0;color:var(--mut)}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><h1>Kilpailijaseuranta, yrityspalvelut</h1><p>DNA:n ja Elisan yrityspalvelut, vertailukohtana Telia. Kaikki hinnat alv 0 %.</p><p id="status" class="mut" role="status">Haetaan tietoja…</p>
+<div class="bar" id="ops"></div></header>
+<section><h2>Hinnat</h2><div class="bar" id="cats"></div><div class="bar"><input id="q" type="search" aria-label="Hae palvelua" placeholder="Hae palvelua"></div><p class="mut" id="cn"></p><div id="plans"></div></section>
+<section><h2>Uutuudet ja nostot</h2><div id="news" class="news"></div></section>
+<section><h2>Hintamuutokset</h2><div id="changes"></div></section>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const OPS=['DNA','Elisa','Telia'],CATS={mobile:'Puhelinliittymät',mbb:'Liikkuva netti',office:'Toimipisteen netti',iot:'IoT ja laitteet',addon:'Lisäpalvelut',cloud:'Pilvi, vaihde ja tietoturva'},NOTES={mobile:'DNA ei julkaise yrityspuhelinliittymien hintoja, vaan pyytää jättämään tarjouspyynnön.',mbb:'Pelkkä liittymä ilman reititintä. DNA ei julkaise yritysnettien hintoja.',office:'DNA ja Telia hinnoittelevat toimipisteen netin tarjouksella, joten vain Elisan hinnat ovat julkisia.',iot:'Nopeudet ja datamäärät vaihtelevat, joten vertaa sisältöä lähteestä. DNA ei julkaise IoT-liittymien hintoja.',addon:'Hinta liittymää kohti. Elisan lisäpalveluille ei löytynyt julkista hintalistaa.',cloud:'Palvelut eivät ole sisällöltään samoja, joten hinnat ovat suuntaa antavia.'};
+const S={plans:null,news:null,changes:null,op:'',cat:'mobile',q:'',status:null,err:''};
+const eur=n=>typeof n==='number'?n.toLocaleString('fi-FI',{minimumFractionDigits:2,maximumFractionDigits:2})+'\u00a0€':'–';
+const day=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(s||'');const k=/^(\d{4})-(\d\d)$/.exec(s||'');return m?+m[3]+'.'+ +m[2]+'.'+m[1]:k?+k[2]+'/'+k[1]:''};
+const link=(u,t)=>/^https:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:'';
+const nm=x=>x.name.startsWith(x.op+' ')?x.name.slice(x.op.length+1):x.name;const cls=o=>OPS.includes(o)?o:'',ok=x=>!S.op||x.op===S.op;
+const empty=(k,t)=>`<p class="empty">${S.err||(S[k]===null?'Haetaan…':t)}</p>`;
+const btns=(id,list,cur,set)=>{$(id).innerHTML=list.map(([v,t])=>`<button data-v="${v}" aria-pressed="${v===cur}">${t}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.v);for(const x of $(id).children)x.setAttribute('aria-pressed',x===b);draw()}};
+function draw(){
+ const p=(S.plans||[]).filter(x=>ok(x)&&x.cat===S.cat&&typeof x.price==='number'&&(x.name+' '+x.speed).toLowerCase().includes(S.q)).sort((a,b)=>a.price-b.price),max=Math.max(1,...p.map(x=>x.price));
+ $('cn').textContent=NOTES[S.cat];
+ $('plans').innerHTML=p.map(x=>`<div class="row ${cls(x.op)}"><div><span class="op">${esc(x.op)}</span> <b>${esc(nm(x))}</b><br><small>${[x.speed,x.term,typeof x.fee==='number'?'avaus '+eur(x.fee):''].filter(Boolean).map(esc).join(' · ')}</small></div><div><div class="track"><i style="width:${x.price/max*60}%"></i><b>${eur(x.price)}/kk</b></div><small>${typeof x.norm==='number'?`norm. ${eur(x.norm)}/kk · `:''}${typeof x.after==='number'?`${x.months?Number(x.months)+' kk, sitten ':'sitten '}${eur(x.after)}/kk · `:''}${link(x.url,'Lähde')}</small></div></div>`).join('')||empty('plans',S.plans?.length?'Ei osumia näillä rajauksilla.':'Hintoja ei ole vielä kerätty.');
+ const n=(S.news||[]).filter(ok).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,60);
+ $('news').innerHTML=n.map(x=>`<article class="${cls(x.op)}"><small><span class="op">${esc(x.op)}</span> · ${day(x.date)}</small><h3>${esc(x.title)}</h3><p>${esc(x.summary)}</p>${link(x.url,'Avaa lähde')}</article>`).join('')||empty('news',S.op==='Telia'?'Nostot kerätään vain kilpailijoista.':'Nostoja ei ole vielä kerätty.');
+ const c=(S.changes||[]).filter(ok).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,100);
+ $('changes').innerHTML=c.map(x=>`<div class="row ${cls(x.op)}"><div><span class="op">${esc(x.op)}</span> <b>${esc(nm(x))}</b><br><small>${day(x.date)}</small></div><div><b>${typeof x.from!=='number'?'Uusi: '+eur(x.to):typeof x.to!=='number'?'Poistunut: '+eur(x.from):eur(x.from)+' → '+eur(x.to)}</b></div></div>`).join('')||empty('changes','Muutokset kirjautuvat tähän, kun hinta poikkeaa edellisestä tarkistuksesta.');
+ const t=Date.parse(S.status?.checked||''),old=Date.now()-t>30*36e5;
+ $('status').textContent=S.err||(t?`Tarkistettu viimeksi ${new Date(t).toLocaleString('fi-FI',{dateStyle:'short',timeStyle:'short'})}${old?'. Tiedot voivat olla vanhentuneita.':''}${S.status.note?' '+S.status.note:''}`:S.plans===null?'Haetaan tietoja…':'Ensimmäistä tarkistusta ei ole vielä tehty.');
+}
+btns('ops',[['','Kaikki'],...OPS.map(o=>[o,o])],S.op,v=>S.op=v);btns('cats',Object.entries(CATS),S.cat,v=>S.cat=v);
+$('q').oninput=e=>{S.q=e.target.value.toLowerCase();draw()};draw();setInterval(draw,6e5);
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{Object.assign(S,{plans:d.plans,news:d.news,changes:d.changes,status:{checked:d.checked,note:d.problems.length?'Osa lähteistä ei vastannut, joten niiden hinnat ovat edelliseltä kerralta: '+d.problems.map(x=>x.split(':')[0]).join(', ')+'.':''}});draw()}).catch(()=>{S.err='Tietoja ei saatu ladattua. Avaa sivu uudelleen.';draw()});
+}</script></body></html>

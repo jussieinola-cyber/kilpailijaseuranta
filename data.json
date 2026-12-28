@@ -1,0 +1,659 @@
+{
+ "checked": "2026-12-28T08:11:40.796Z",
+ "problems": [],
+ "plans": [
+  {
+   "id": "dna-cloud-google-workspace-business-starter",
+   "op": "DNA",
+   "cat": "cloud",
+   "name": "Google Workspace Business Starter",
+   "speed": "per käyttäjä, joustava 8,10 €/kk",
+   "price": 6.8,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
+   "term": "sopimushinta"
+  },
+  {
+   "id": "dna-cloud-google-workspace-business-standard",
+   "op": "DNA",
+   "cat": "cloud",
+   "name": "Google Workspace Business Standard",
+   "speed": "per käyttäjä, joustava 16,20 €/kk",
+   "price": 13.6,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
+   "term": "sopimushinta"
+  },
+  {
+   "id": "dna-cloud-google-workspace-business-plus",
+   "op": "DNA",
+   "cat": "cloud",
+   "name": "Google Workspace Business Plus",
+   "speed": "per käyttäjä, joustava 25,30 €/kk",
+   "price": 21.1,
+   "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
+   "term": "sopimushinta"
+  },
+  {
+   "id": "dna-addon-dna-selausturva",
+   "op": "DNA",
+   "cat": "addon",
+   "name": "DNA Selausturva",
+   "speed": "sisältyy DNA Business Varma -liittymiin",
+   "price": 2.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
+   "fee": 5
+  },
+  {
+   "id": "dna-addon-dna-numerovahti",
+   "op": "DNA",
+   "cat": "addon",
+   "name": "DNA Numerovahti",
+   "speed": "sisältyy DNA Business Varma -liittymiin",
+   "price": 4.5,
+   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
+   "fee": 5
+  },
+  {
+   "id": "dna-addon-dna-multi-sim",
+   "op": "DNA",
+   "cat": "addon",
+   "name": "DNA Multi-SIM",
+   "speed": "rinnakkaisliittymä",
+   "price": 7.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
+   "fee": 2
+  },
+  {
+   "id": "elisa-office-elisa-netti-basic-kuitu",
+   "op": "Elisa",
+   "cat": "office",
+   "name": "Elisa Netti Basic (kuitu)",
+   "speed": "1/1 Gbit/s",
+   "price": 159,
+   "url": "https://yrityksille.elisa.fi/netti-pienelle-yritykselle",
+   "norm": 250,
+   "term": "36 kk sopimus"
+  },
+  {
+   "id": "elisa-cloud-elisa-yritystietoturva-3-laitetta",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Elisa Yritystietoturva, 3 laitetta",
+   "speed": "kuukausitilaus",
+   "price": 10.9,
+   "url": "https://yrityksille.elisa.fi/yritystietoturva"
+  },
+  {
+   "id": "elisa-cloud-elisa-yritystietoturva-6-laitetta",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Elisa Yritystietoturva, 6 laitetta",
+   "speed": "kuukausitilaus",
+   "price": 12.8,
+   "url": "https://yrityksille.elisa.fi/yritystietoturva"
+  },
+  {
+   "id": "elisa-cloud-elisa-yritystietoturva-15-laitetta",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Elisa Yritystietoturva, 15 laitetta",
+   "speed": "kuukausitilaus",
+   "price": 18.7,
+   "url": "https://yrityksille.elisa.fi/yritystietoturva"
+  },
+  {
+   "id": "elisa-cloud-elisa-ring-puhelinvaihde",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Elisa Ring -puhelinvaihde",
+   "speed": "per käyttäjä, alkaen-hinta",
+   "price": 8.9,
+   "url": "https://yrityksille.elisa.fi/ring-mobiilivaihde"
+  },
+  {
+   "id": "elisa-cloud-microsoft-365-business-basic",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Microsoft 365 Business Basic",
+   "speed": "per käyttäjä, alkaen-hinta",
+   "price": 6.3,
+   "url": "https://yrityksille.elisa.fi/microsoft-365"
+  },
+  {
+   "id": "elisa-cloud-microsoft-365-business-standard",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Microsoft 365 Business Standard",
+   "speed": "per käyttäjä, alkaen-hinta",
+   "price": 11.7,
+   "url": "https://yrityksille.elisa.fi/microsoft-365"
+  },
+  {
+   "id": "elisa-cloud-microsoft-365-business-premium",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Microsoft 365 Business Premium",
+   "speed": "per käyttäjä, alkaen-hinta",
+   "price": 20.65,
+   "url": "https://yrityksille.elisa.fi/microsoft-365"
+  },
+  {
+   "id": "elisa-cloud-microsoft-365-e3-eea",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Microsoft 365 E3 EEA",
+   "speed": "per käyttäjä, alkaen-hinta",
+   "price": 35.7,
+   "url": "https://yrityksille.elisa.fi/microsoft-365"
+  },
+  {
+   "id": "elisa-cloud-microsoft-365-e5-eea",
+   "op": "Elisa",
+   "cat": "cloud",
+   "name": "Microsoft 365 E5 EEA",
+   "speed": "per käyttäjä, alkaen-hinta",
+   "price": 57.7,
+   "url": "https://yrityksille.elisa.fi/microsoft-365"
+  },
+  {
+   "id": "elisa-office-elisa-netti-lite",
+   "op": "Elisa",
+   "cat": "office",
+   "name": "Elisa Netti Lite",
+   "speed": "alkaen-hinta, sisältää reitittimen",
+   "price": 29.9,
+   "url": "https://yrityksille.elisa.fi/netti-pieneen-toimistoon"
+  },
+  {
+   "id": "elisa-mobile-elisa-yrityspuhe-plus",
+   "op": "Elisa",
+   "cat": "mobile",
+   "name": "Elisa Yrityspuhe Plus",
+   "speed": "100 Mbit/s",
+   "price": 22.49,
+   "url": "https://yrityksille.elisa.fi/yritysliittymat",
+   "norm": 29.99,
+   "fee": 8.99,
+   "term": "24 kk sopimus"
+  },
+  {
+   "id": "elisa-mobile-elisa-yrityspuhe-pro",
+   "op": "Elisa",
+   "cat": "mobile",
+   "name": "Elisa Yrityspuhe Pro",
+   "speed": "600 Mbit/s",
+   "price": 33.74,
+   "url": "https://yrityksille.elisa.fi/yritysliittymat",
+   "norm": 44.99,
+   "fee": 8.99,
+   "term": "24 kk sopimus"
+  },
+  {
+   "id": "elisa-mobile-elisa-yrityspuhe-premium",
+   "op": "Elisa",
+   "cat": "mobile",
+   "name": "Elisa Yrityspuhe Premium",
+   "speed": "2000 Mbit/s",
+   "price": 53.99,
+   "url": "https://yrityksille.elisa.fi/yritysliittymat",
+   "norm": 59.99,
+   "fee": 8.99,
+   "term": "24 kk sopimus"
+  },
+  {
+   "id": "elisa-mobile-elisa-yrityspuhe-basic",
+   "op": "Elisa",
+   "cat": "mobile",
+   "name": "Elisa Yrityspuhe Basic",
+   "speed": "10 Mbit/s",
+   "price": 14.99,
+   "url": "https://yrityksille.elisa.fi/yritysliittymat",
+   "fee": 8.99,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-iot-elisa-laitenetti-5g",
+   "op": "Elisa",
+   "cat": "iot",
+   "name": "Elisa Laitenetti 5G",
+   "speed": "50 Mbit/s",
+   "price": 23.95,
+   "url": "https://yrityksille.elisa.fi/laitenetti",
+   "fee": 4.11,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-iot-elisa-laitenetti-s",
+   "op": "Elisa",
+   "cat": "iot",
+   "name": "Elisa Laitenetti S",
+   "speed": "256 kbit/s",
+   "price": 3.91,
+   "url": "https://yrityksille.elisa.fi/laitenetti",
+   "fee": 4.11,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-iot-elisa-laitenetti-m",
+   "op": "Elisa",
+   "cat": "iot",
+   "name": "Elisa Laitenetti M",
+   "speed": "256 kbit/s",
+   "price": 6.93,
+   "url": "https://yrityksille.elisa.fi/laitenetti",
+   "fee": 4.11,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-iot-elisa-laitenetti-l",
+   "op": "Elisa",
+   "cat": "iot",
+   "name": "Elisa Laitenetti L",
+   "speed": "512 kbit/s",
+   "price": 8.94,
+   "url": "https://yrityksille.elisa.fi/laitenetti",
+   "fee": 4.11,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-mbb-elisa-yritysdata-1000-m",
+   "op": "Elisa",
+   "cat": "mbb",
+   "name": "Elisa Yritysdata 1000 M",
+   "speed": "1000 Mbit/s",
+   "price": 48.99,
+   "url": "https://yrityksille.elisa.fi/mobiililaajakaista",
+   "fee": 8.99,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-mbb-elisa-yritysdata-600-m",
+   "op": "Elisa",
+   "cat": "mbb",
+   "name": "Elisa Yritysdata 600 M",
+   "speed": "600 Mbit/s",
+   "price": 43.55,
+   "url": "https://yrityksille.elisa.fi/mobiililaajakaista",
+   "fee": 8.99,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-mbb-elisa-yritysdata-300-m",
+   "op": "Elisa",
+   "cat": "mbb",
+   "name": "Elisa Yritysdata 300 M",
+   "speed": "300 Mbit/s",
+   "price": 19.99,
+   "url": "https://yrityksille.elisa.fi/mobiililaajakaista",
+   "norm": 38.1,
+   "fee": 8.99,
+   "term": "24 kk sopimus"
+  },
+  {
+   "id": "elisa-mbb-elisa-yritysdata-100-m",
+   "op": "Elisa",
+   "cat": "mbb",
+   "name": "Elisa Yritysdata 100 M",
+   "speed": "100 Mbit/s",
+   "price": 32.66,
+   "url": "https://yrityksille.elisa.fi/mobiililaajakaista",
+   "fee": 8.99,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-mbb-elisa-yritysdata-50-m",
+   "op": "Elisa",
+   "cat": "mbb",
+   "name": "Elisa Yritysdata 50 M",
+   "speed": "50 Mbit/s",
+   "price": 25.04,
+   "url": "https://yrityksille.elisa.fi/mobiililaajakaista",
+   "fee": 8.99,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "elisa-mbb-elisa-yritysdata-10-m",
+   "op": "Elisa",
+   "cat": "mbb",
+   "name": "Elisa Yritysdata 10 M",
+   "speed": "10 Mbit/s",
+   "price": 16.32,
+   "url": "https://yrityksille.elisa.fi/mobiililaajakaista",
+   "fee": 8.99,
+   "term": "ei määräaikaa"
+  },
+  {
+   "id": "telia-addon-telia-selausturva",
+   "op": "Telia",
+   "cat": "addon",
+   "name": "Telia Selausturva",
+   "speed": "lisäpalvelu",
+   "price": 2.99,
+   "url": "https://www.telia.fi/yrityksille/tuotteet/liittymat/lisapalvelut"
+  },
+  {
+   "id": "telia-addon-telia-ruuhkaturva",
+   "op": "Telia",
+   "cat": "addon",
+   "name": "Telia Ruuhkaturva",
+   "speed": "lisäpalvelu",
+   "price": 6.99,
+   "url": "https://www.telia.fi/yrityksille/tuotteet/liittymat/lisapalvelut",
+   "fee": 8.99
+  },
+  {
+   "id": "telia-addon-telia-kuka-soittaa",
+   "op": "Telia",
+   "cat": "addon",
+   "name": "Telia Kuka soittaa?",
+   "speed": "lisäpalvelu",
+   "price": 3.99,
+   "url": "https://www.telia.fi/yrityksille/tuotteet/liittymat/lisapalvelut",
+   "fee": 8.99
+  },
+  {
+   "id": "telia-addon-telia-vastaaja-plus",
+   "op": "Telia",
+   "cat": "addon",
+   "name": "Telia Vastaaja Plus",
+   "speed": "lisäpalvelu",
+   "price": 2.99,
+   "url": "https://www.telia.fi/yrityksille/tuotteet/liittymat/lisapalvelut",
+   "fee": 8.99
+  },
+  {
+   "id": "telia-addon-telia-poissaolotiedote",
+   "op": "Telia",
+   "cat": "addon",
+   "name": "Telia Poissaolotiedote",
+   "speed": "lisäpalvelu",
+   "price": 2.99,
+   "url": "https://www.telia.fi/yrityksille/tuotteet/liittymat/lisapalvelut",
+   "fee": 8.99
+  },
+  {
+   "id": "telia-addon-telia-yhteys-multi-alykello",
+   "op": "Telia",
+   "cat": "addon",
+   "name": "Telia Yhteys Multi (älykello)",
+   "speed": "rinnakkaisliittymä",
+   "price": 7.95,
+   "url": "https://www.telia.fi/yrityksille/tuotteet/liittymat/lisapalvelut",
+   "fee": 8.99
+  },
+  {
+   "id": "telia-addon-telia-yhteys-multiplus-toinen-puhelin",
+   "op": "Telia",
+   "cat": "addon",
+   "name": "Telia Yhteys Multi+ (toinen puhelin)",
+   "speed": "rinnakkaisliittymä",
+   "price": 17.95,
+   "url": "https://www.telia.fi/yrityksille/tuotteet/liittymat/lisapalvelut",
+   "fee": 8.99
+  },
+  {
+   "id": "telia-iot-telia-m2m-xl-100m",
+   "op": "Telia",
+   "cat": "iot",
+   "name": "Telia M2M XL 100M",
+   "speed": "100 Mbit/s",
+   "price": 18.37,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/m2m"
+  },
+  {
+   "id": "telia-iot-telia-m2m-xl-25m",
+   "op": "Telia",
+   "cat": "iot",
+   "name": "Telia M2M XL 25M",
+   "speed": "25 Mbit/s",
+   "price": 15.37,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/m2m"
+  },
+  {
+   "id": "telia-iot-telia-m2m-xl-5m",
+   "op": "Telia",
+   "cat": "iot",
+   "name": "Telia M2M XL 5M",
+   "speed": "5 Mbit/s",
+   "price": 12.37,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/m2m"
+  },
+  {
+   "id": "telia-iot-telia-m2m-xl-0-128m",
+   "op": "Telia",
+   "cat": "iot",
+   "name": "Telia M2M XL 0,128M",
+   "speed": "128 kbit/s",
+   "price": 5.37,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/m2m"
+  },
+  {
+   "id": "telia-iot-telia-m2m-m",
+   "op": "Telia",
+   "cat": "iot",
+   "name": "Telia M2M M",
+   "speed": "25 Mbit/s",
+   "price": 3.79,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/m2m"
+  },
+  {
+   "id": "telia-iot-telia-m2m-s",
+   "op": "Telia",
+   "cat": "iot",
+   "name": "Telia M2M S",
+   "speed": "25 Mbit/s",
+   "price": 2.11,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/m2m"
+  },
+  {
+   "id": "telia-mbb-telia-sujuva-5g-netti-premium",
+   "op": "Telia",
+   "cat": "mbb",
+   "name": "Telia Sujuva 5G Netti Premium",
+   "speed": "1000 Mbit/s",
+   "price": 46.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista"
+  },
+  {
+   "id": "telia-mbb-telia-sujuva-5g-netti-600m",
+   "op": "Telia",
+   "cat": "mbb",
+   "name": "Telia Sujuva 5G Netti 600M",
+   "speed": "600 Mbit/s",
+   "price": 37.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista"
+  },
+  {
+   "id": "telia-mbb-telia-sujuva-5g-netti-300m",
+   "op": "Telia",
+   "cat": "mbb",
+   "name": "Telia Sujuva 5G Netti 300M",
+   "speed": "300 Mbit/s",
+   "price": 33.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista"
+  },
+  {
+   "id": "telia-mbb-telia-sujuva-5g-netti-100m",
+   "op": "Telia",
+   "cat": "mbb",
+   "name": "Telia Sujuva 5G Netti 100M",
+   "speed": "100 Mbit/s",
+   "price": 21.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/mobiililaajakaista",
+   "norm": 27.99
+  },
+  {
+   "id": "telia-mobile-telia-sujuva-5g-premium",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Sujuva 5G Premium",
+   "speed": "1000 Mbit/s",
+   "price": 49.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
+  },
+  {
+   "id": "telia-mobile-telia-sujuva-5g-750m",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Sujuva 5G 750M",
+   "speed": "750 Mbit/s",
+   "price": 42.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
+  },
+  {
+   "id": "telia-mobile-telia-sujuva-5g-300m",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Sujuva 5G 300M",
+   "speed": "300 Mbit/s",
+   "price": 36.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
+  },
+  {
+   "id": "telia-mobile-telia-sujuva-5g-150m",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Sujuva 5G 150M",
+   "speed": "150 Mbit/s",
+   "price": 26.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat",
+   "norm": 32.99
+  },
+  {
+   "id": "telia-mobile-telia-business-10m",
+   "op": "Telia",
+   "cat": "mobile",
+   "name": "Telia Business 10M",
+   "speed": "10 Mbit/s",
+   "price": 27.99,
+   "url": "https://www.telia.fi/yrityksille/kauppa/tuotteet/puhelinliittymat"
+  }
+ ],
+ "news": [
+  {
+   "op": "DNA",
+   "date": "2026-12-03",
+   "title": "DNA rakentaa uusia valokuituyhteyksiä Kymenlaaksosta Kainuuseen – kuituinvestoinnit vahvistavat yhteyksiä eri puolilla Suomea",
+   "url": "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72556740",
+   "summary": "Kymenlaakson ja Kainuun välinen kuituhanke valmistuu vuoden 2027 loppuun mennessä. DNA:n valokuitu on rakennettu reilussa vuodessa yli 1 200 taloyhtiöön."
+  },
+  {
+   "op": "Elisa",
+   "date": "2026-12-23",
+   "title": "Elisan palvelut laajasti TA-Yhtiöiden kiinteistöihin ja sen asukkaiden saataville",
+   "url": "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisan-palvelut-laajasti-ta-yhti%C3%B6iden-kiinteist%C3%B6ihin-ja-sen-asukkaiden-saataville/32D8BD76E999BC94/",
+   "summary": "Yli 25 000 asunnon nettiyhteydet siirtyvät Elisalle vaiheittain tammikuusta 2027 alkaen. Yli 130 kiinteistön sisäverkot uusitaan."
+  },
+  {
+   "op": "Elisa",
+   "date": "2026-12-15",
+   "title": "Kesko ja Elisa syventävät yhteistyötään verkko- ja viestintäpalveluiden ja tietoturvan kehittämisessä",
+   "url": "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/kesko-ja-elisa-syvent%C3%A4v%C3%A4t-yhteisty%C3%B6t%C3%A4%C3%A4n-verkko--ja-viestint%C3%A4palveluiden-ja-tietoturvan-kehitt%C3%A4misess%C3%A4/3A151BE1447F4B70/",
+   "summary": "Monivuotinen sopimus kattaa tietoliikenne- ja tietoturvapalvelut Keskon toimintamaissa sekä matkapuhelin- ja puhepalvelut Suomessa."
+  },
+  {
+   "op": "Elisa",
+   "date": "2026-11-10",
+   "title": "Elisa tuo ympärivuorokautisen kybervalvonnan pk-yritysten ulottuville",
+   "url": "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-tuo-ymp%C3%A4rivuorokautisen-kybervalvonnan-pk-yritysten-ulottuville/D565034A8664E44E/",
+   "summary": "Uusi Kybervalvomo tarjoaa pk-yrityksille ympärivuorokautisen valvonnan ja reagoinnin ilman omaa valvomoa."
+  },
+  {
+   "op": "DNA",
+   "date": "2026-12-15",
+   "title": "Tekoälyperusteinen DNA SOC valvoo yritysten tietoturvaa herkeämättä ja kustannustehokkaasti – palvelu havaitsee uudet kyberuhat nopeasti",
+   "url": "https://www.dna.fi/web/yrityksille/blogi/-/blogs/tekoalyavusteinen-dna-soc-valvoo-yritysten-tietoturvaa-herkeamatta-ja-kustannustehokkaasti-palvelu-havaitsee-uudet-kyberuhat-nopeasti",
+   "summary": "DNA:n tietoturvavalvomo (SOC) hyödyntää nyt laajasti tekoälyä yritysten IT-ympäristöjen valvonnassa. DNA lupaa aiempaa tarkempaa ja kustannustehokkaampaa valvontaa."
+  },
+  {
+   "op": "DNA",
+   "date": "2026-12-15",
+   "title": "Näin yrityksesi saa pilven hyödyt ilman hallinnan ja ylläpidon taakkaa – suuryritystason pilvipalvelu myös pk-yrityksille",
+   "url": "https://www.dna.fi/web/yrityksille/blogi/-/blogs/nain-yrityksesi-saa-pilven-hyodyt-ilman-hallinnan-ja-yllapidon-taakkaa-suuryritystason-pilvipalvelu-myos-pk-yrityksille",
+   "summary": "DNA Hallittu julkipilvi tuo pk-yrityksille valmiiksi hallinnoidun pilven, joka toimii Google Cloud -alustalla."
+  },
+  {
+   "op": "Elisa",
+   "date": "2026-10-15",
+   "title": "Elisa tuo yrityksille reaaliaikaisen tekoälyassistentin Moontalk AIRIn",
+   "url": "https://yrityksille.elisa.fi/ideat/moontalk-airi-reaaliaikainen-tekoalyassistentti",
+   "summary": "Moontalk AIRI auttaa yrityksiä kesken puhelun ja kokouksen. Reaaliaikainen versio tuli lokakuussa beetana valituille asiakkaille."
+  },
+  {
+   "op": "Elisa",
+   "date": "2026-12-28",
+   "title": "Elisa Netti Liten hinta nousee 2 €/kk tammikuussa 2027",
+   "url": "https://yrityksille.elisa.fi/netti-pieneen-toimistoon",
+   "summary": "Samalla liittymään lisätään haittasivujen esto. Korotus (alv 0 %) ei koske kaapelimodeemiliittymiä. Päiväys on havaintopäivä."
+  }
+ ],
+ "changes": [],
+ "seen": [
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72608742",
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72590966",
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72568457",
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72569297",
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72556740",
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72548825",
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72540820",
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72519468",
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72514247",
+  "https://corporate.dna.fi/lehdistotiedotteet?type=stt2&id=72481258",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/netti-lahiverkko-ja-tietoturva-kriittinen-kolmikko-joka-pitaa-firmasi-pyorat-pyorimassa",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/kun-luottamuksesta-tulee-kyberiskun-kohde",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/kasvavatko-tekoalyn-hyodyt-nopeammin-kuin-riskit-siihen-yltaa-nyt-vain-harva",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/nain-yrityksesi-saa-pilven-hyodyt-ilman-hallinnan-ja-yllapidon-taakkaa-suuryritystason-pilvipalvelu-myos-pk-yrityksille",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/tekoalyavusteinen-dna-soc-valvoo-yritysten-tietoturvaa-herkeamatta-ja-kustannustehokkaasti-palvelu-havaitsee-uudet-kyberuhat-nopeasti",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/teknologiatrendit-2027-virittaydy-digitaalisen-tulevaisuuden-uudelle-taajuudelle",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/eurooppa-etsii-teknologista-itsenaisyytta-suvereniteettikeskustelun-tulisi-raivata-tilaa-innovaatioille-ja-saantelyn-purkamiselle",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/tietoliikenneverkkojen-ostaminen-mullistuu-ihminen-hankkii-kapasiteettia-kaiken-varalle-sovellus-suorituskykya-tasmatarpeeseen",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/digitaalinen-luottamus-joutuu-koetukselle-tekoaly-haastaa-rakentamaan-turvallisuuden-osaksi-tuotteita-ja-palveluita",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/tekoaly-astuu-ruuduilta-fyysiseen-maailmaan-fyysinen-tekoaly-voi-olla-suomen-seuraava-vientivaltti",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/haloo-huijari-vai-harmiton-puhelu-valta-huijaus-ja-massapuhelut-numerovahdin-avulla",
+  "https://www.dna.fi/web/yrityksille/blogi/-/blogs/tyoymparisto-muuttuu-vauhdilla-dna-alykas-toimisto-varmistaa-etta-pysyt-muutoksessa-mukana",
+  "https://yrityksille.elisa.fi/ideat/puolustus-alkaa-ennen-ensimmaista-halytysta",
+  "https://yrityksille.elisa.fi/ideat/kyberturvallisuus-reagointikyky",
+  "https://yrityksille.elisa.fi/ideat/moontalk-airi-reaaliaikainen-tekoalyassistentti",
+  "https://yrityksille.elisa.fi/ideat/moontalk-airi-real-time-ai-assistance",
+  "https://yrityksille.elisa.fi/ideat/jabra-evolve3-ammattitason-kuulokkeet-hybridityohon",
+  "https://yrityksille.elisa.fi/ideat/kyberhyokkayksen-anatomia",
+  "https://yrityksille.elisa.fi/ideat/kyberturvallisuus-on-merkittava-osa-msk-groupin-kansainvalista-kasvua",
+  "https://yrityksille.elisa.fi/ideat/palosaaren-porotila-luottaa-elisa-poro-paikannuspalveluun",
+  "https://yrityksille.elisa.fi/ideat/iphone-duo-ja-iphone-18-pro",
+  "https://yrityksille.elisa.fi/ideat/elisa-rakentaa-tieta-6g-aikaan-tekoalyohjatulla-verkolla",
+  "https://yrityksille.elisa.fi/ideat/google-pixel-11-puhelimet-tuovat-tyoarkeen-uudenlaiset-tekoalyagentit",
+  "https://yrityksille.elisa.fi/ideat/nain-uusi-numeropalvelu-helpottaa-tyoarkea",
+  "https://yrityksille.elisa.fi/ideat/kannettavan-tietokoneen-valintaopas",
+  "https://yrityksille.elisa.fi/ideat/langattomat-kuulokkeet-vai-kaiutinpuhelin",
+  "https://yrityksille.elisa.fi/ideat/aktiivisuusranneke-kannustaa-yrittajaa",
+  "https://yrityksille.elisa.fi/ideat/keskihintaiset-5g-puhelimet-ovat-houkutteleva-jarkiostos",
+  "https://yrityksille.elisa.fi/ideat/lenovon-kannettavat-tietokoneet-vertailussa",
+  "https://yrityksille.elisa.fi/ideat/tabletti-tyokoneena-mita-kannattaa-tietaa-ja-mita-vaihtoehtoja-on",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisan-palvelut-laajasti-ta-yhti%C3%B6iden-kiinteist%C3%B6ihin-ja-sen-asukkaiden-saataville/32D8BD76E999BC94/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/the-white-lotus--sarjasta-tuttu-arnas-fedaravi%C4%8Dius-t%C3%A4hditt%C3%A4%C3%A4-ivalon-kuudetta-kautta/1C4775CD8FC3DE38/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-ja-suomen-yritt%C3%A4j%C3%A4t-jatkavat-pitk%C3%A4j%C3%A4nteist%C3%A4-yhteisty%C3%B6t%C3%A4-suomalaisen-yritt%C3%A4jyyden-ja-pk-yritysten-kasvun-tukemiseksi/A6C7A924D64A8C16/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/t%C3%A4llainen-oli-kybervuosi-2026:-jopa-kolme-kertaa-voimakkaampia-hy%C3%B6kk%C3%A4yksi%C3%A4/CCAAD16CE91F47EE/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/cisco-huomioi-elisan-osaamisen-turvallisten-tietoverkkojen-toimittajana/90046962661386/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/kesko-ja-elisa-syvent%C3%A4v%C3%A4t-yhteisty%C3%B6t%C3%A4%C3%A4n-verkko--ja-viestint%C3%A4palveluiden-ja-tietoturvan-kehitt%C3%A4misess%C3%A4/3A151BE1447F4B70/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-ja-helsingin-yliopisto-tutkimaan-teko%C3%A4lyn-tietoturvaa-6g-verkkoja-ja-uuden-sukupolven-teko%C3%A4lyagentteja/B3F83E2FF905E12D/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-tarjoaa-palvelukseen-astuville-nuorille-puhelinliittym%C3%A4n-puoleksi-vuodeksi/68A38ADE52CE9DC5/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisan-marraskuun-myydyimm%C3%A4t-puhelimet-ja-puettavat-hyvinvointilaitteet:-black-friday-vauhditti-laitekauppaa-ja-k%C3%A4ynnisti-joululahjasesongin/CAD04FBBF408BBD9/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/matkalla-it%C3%A4valtaan-elisa-muodosti-euroopan-ensimm%C3%A4isen-roaming-yhteyden-itsen%C3%A4isess%C3%A4-5g-verkossa/0A0DFB1C541C214A/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/oma-h%C3%A4me-uudistaa-perustietotekniikkapalvelunsa-elisa-kumppaniksi-tukemaan-6-600-ammattilaisen-ty%C3%B6t%C3%A4/EEB0629D34256702/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-kehitti-tavan-varoittaa-huijauksista-puhelun-aikana-ensimm%C3%A4isen%C3%A4-k%C3%A4ytt%C3%B6%C3%B6n-elisan-ja-s%C3%A4%C3%A4st%C3%B6pankin-asiakkaille/CD737E045F472E40/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-ja-sensofusion-perustavat-yhteisyrityksen-joka-rakentaa-yksityisomisteisen-droonintunnistusverkon/A3CB3B7B5B31F3A3/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-tuo-ymp%C3%A4rivuorokautisen-kybervalvonnan-pk-yritysten-ulottuville/D565034A8664E44E/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-viihteen-alkuper%C3%A4issarja-kylm%C3%A4%C3%A4n-kadonneet-vie-murhamysteerin-lapin-turistikeskuksen-kulissien-taakse-traileri-julki/55419B52AEBFD83A/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/koululaisten-digiarjessa-iso-muutos-kolmessa-vuodessa:-teko%C3%A4ly-uudenlainen-nettikiusaaminen-ja-kehittyv%C3%A4t-huijaukset-haastavat-digitaitoja/162D998E79C0C8BC/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/n%C3%A4in-suomalaiset-matkustivat-syyslomalla:-etel%C3%A4-euroopan-kohteet-kasvattivat-suosiotaan-kotimaassa-suosittiin-matkailu--ja-m%C3%B6kkipaikkakuntia/8B13B2D3F81AE045/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisan-lokakuun-myydyimm%C3%A4t-puhelimet-ja-puettavat-hyvinvointilaitteet:-laadukkaat-laitteet-kiinnostavat-niin-kuluttajia-kuin-yrityksi%C3%A4/22870784E56CAA9E/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/puhelinliittymien-turvallisuus-on-parantunut-nopeasti-toivottu-uusi-ominaisuus-elisan-ulkomaisista-numeroista-saapuvien-puhelujen-estoon/70A9CFFA6E6F7030/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/php-haavoittuvuus-ei-vaikuta-elisan-keskeisiin-asiointipalveluihin/45716897300794/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-alkaa-rakentaa-suomeen-teko%C3%A4lyverkkoa-nvidian-ja-nokian-kanssa/4C50D94ED87DA140/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/mediakonserni-keskisuomalainen-ja-elisa-k%C3%A4ynnist%C3%A4v%C3%A4t-yhteishankkeen-digiosallisuuden-vahvistamiseksi/30484429912614/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/sveitsil%C3%A4inen-poweredge-valitsi-elisa-industriqin-gridlen-optimoimaan-37-megawattitunnin-akkuhanketta-suomessa/184EA1D89D268998/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-viihteen-alkuper%C3%A4issarja-taivaan-kansalaiset-pureutuu-veljesten-v%C3%A4liseen-valtataistoon-uskonlahkossa/E637CF64619F62A2/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/mtv-katsomo+-sis%C3%A4ltyy-jatkossa-elisa-viihteen-tilauksiin/0416E59AFA4F3BEB/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisan-syyskuun-myydyimm%C3%A4t-puhelimet-ja-puettavat-hyvinvointilaitteet:-applen-uutuudet-nousivat-heti-listoille/8C4CA26A6944F6FF/",
+  "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/elisa-rakentaa-kempowerille-teko%C3%A4ly%C3%A4-hy%C3%B6dynt%C3%A4v%C3%A4t-tulevaisuuden-it-k%C3%A4ytt%C3%A4j%C3%A4palvelut/81450509313702/"
+ ]
+}
