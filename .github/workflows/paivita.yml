@@ -1,0 +1,30 @@
+name: Päivitä hinnat
+on:
+  schedule:
+    # Klo 6.37 talviaikaan ja 7.37 kesäaikaan, arkisin
+    - cron: '37 4 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: paivitys
+jobs:
+  paivita:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - name: Kerää hinnat
+        run: timeout 180 node keraa.js data.json uusi.json
+      - name: Tarkista ja tallenna
+        run: |
+          node -e "const n=JSON.parse(require('fs').readFileSync('uusi.json')).plans.length;if(n<35){console.error('Vain '+n+' hintaa, ei tallenneta');process.exit(1)}"
+          mv uusi.json data.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data.json
+          git diff --cached --quiet || git commit -m 'Päivitä hinnat'
+          git push
