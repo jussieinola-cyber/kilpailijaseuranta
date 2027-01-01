@@ -1,37 +1,11 @@
 {
- "checked": "2026-12-31T05:31:05.577Z",
- "problems": [],
+ "checked": "2027-01-01T05:33:04.264Z",
+ "problems": [
+  "Elisa Netti Basic: hintaa ei löytynyt",
+  "Elisa Netti Lite: hintaa ei löytynyt",
+  "Telia M2M: löytyi 2, odotettiin vähintään 5"
+ ],
  "plans": [
-  {
-   "id": "dna-addon-dna-selausturva",
-   "op": "DNA",
-   "cat": "addon",
-   "name": "DNA Selausturva",
-   "speed": "sisältyy DNA Business Varma -liittymiin",
-   "price": 2.9,
-   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
-   "fee": 5
-  },
-  {
-   "id": "dna-addon-dna-numerovahti",
-   "op": "DNA",
-   "cat": "addon",
-   "name": "DNA Numerovahti",
-   "speed": "sisältyy DNA Business Varma -liittymiin",
-   "price": 4.5,
-   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
-   "fee": 5
-  },
-  {
-   "id": "dna-addon-dna-multi-sim",
-   "op": "DNA",
-   "cat": "addon",
-   "name": "DNA Multi-SIM",
-   "speed": "rinnakkaisliittymä",
-   "price": 7.9,
-   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
-   "fee": 2
-  },
   {
    "id": "dna-cloud-google-workspace-business-starter",
    "op": "DNA",
@@ -61,6 +35,36 @@
    "price": 21.1,
    "url": "https://www.dna.fi/yrityksille/toimistoviestinta/google-workspace",
    "term": "sopimushinta"
+  },
+  {
+   "id": "dna-addon-dna-selausturva",
+   "op": "DNA",
+   "cat": "addon",
+   "name": "DNA Selausturva",
+   "speed": "sisältyy DNA Business Varma -liittymiin",
+   "price": 2.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
+   "fee": 5
+  },
+  {
+   "id": "dna-addon-dna-numerovahti",
+   "op": "DNA",
+   "cat": "addon",
+   "name": "DNA Numerovahti",
+   "speed": "sisältyy DNA Business Varma -liittymiin",
+   "price": 4.5,
+   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
+   "fee": 5
+  },
+  {
+   "id": "dna-addon-dna-multi-sim",
+   "op": "DNA",
+   "cat": "addon",
+   "name": "DNA Multi-SIM",
+   "speed": "rinnakkaisliittymä",
+   "price": 7.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/lisapalvelut",
+   "fee": 2
   },
   {
    "id": "dna-cloud-dna-microsoft-365-business-basic",
@@ -117,12 +121,12 @@
    "cat": "mobile",
    "name": "DNA Varma 5G 300M",
    "speed": "300 Mbit/s",
-   "price": 24.95,
+   "price": 26.95,
    "url": "https://www.dna.fi/yrityksille/liittymat/puhelinliittymat",
    "months": 24,
    "after": 35.9,
    "fee": 8.9,
-   "term": "24 kk sopimus, tarjous 31.12.2026 asti"
+   "term": "24 kk sopimus, tarjous 31.01.2027 asti"
   },
   {
    "id": "dna-mobile-dna-varma-5g-600m",
@@ -130,12 +134,8 @@
    "cat": "mobile",
    "name": "DNA Varma 5G 600M",
    "speed": "600 Mbit/s",
-   "price": 28.95,
-   "url": "https://www.dna.fi/yrityksille/liittymat/puhelinliittymat",
-   "months": 24,
-   "after": 40.9,
-   "fee": 8.9,
-   "term": "24 kk sopimus, tarjous 31.12.2026 asti"
+   "price": 40.9,
+   "url": "https://www.dna.fi/yrityksille/liittymat/puhelinliittymat"
   },
   {
    "id": "dna-mobile-dna-rajaton-5g-100m",
@@ -143,8 +143,11 @@
    "cat": "mobile",
    "name": "DNA Rajaton 5G 100M",
    "speed": "100 Mbit/s",
-   "price": 28.9,
-   "url": "https://www.dna.fi/yrityksille/liittymat/puhelinliittymat"
+   "price": 20.95,
+   "url": "https://www.dna.fi/yrityksille/liittymat/puhelinliittymat",
+   "months": 24,
+   "after": 28.9,
+   "term": "24 kk sopimus, tarjous 31.01.2027 asti"
   },
   {
    "id": "dna-mbb-dna-liikkuva-laajakaista-eu-5g-1000m",
@@ -156,7 +159,7 @@
    "url": "https://www.dna.fi/yrityksille/liittymat/nettiliittymat/liikkuva-laajakaista",
    "months": 12,
    "after": 40.9,
-   "term": "12 kk sopimus, tarjous 31.12.2026 asti"
+   "term": "12 kk sopimus, tarjous 31.01.2027 asti"
   },
   {
    "id": "dna-mbb-dna-liikkuva-laajakaista-eu-5g-600m",
@@ -173,11 +176,11 @@
    "cat": "mbb",
    "name": "DNA Liikkuva laajakaista 5G 300M",
    "speed": "300 Mbit/s",
-   "price": 21.95,
+   "price": 20.95,
    "url": "https://www.dna.fi/yrityksille/liittymat/nettiliittymat/liikkuva-laajakaista",
    "months": 12,
    "after": 29.9,
-   "term": "12 kk sopimus, tarjous 31.12.2026 asti"
+   "term": "12 kk sopimus, tarjous 31.01.2027 asti"
   },
   {
    "id": "dna-mbb-dna-liikkuva-laajakaista-5g-150m",
@@ -712,7 +715,36 @@
    "summary": "Samalla liittymään lisätään haittasivujen esto. Korotus (alv 0 %) ei koske kaapelimodeemiliittymiä. Päiväys on havaintopäivä."
   }
  ],
- "changes": [],
+ "changes": [
+  {
+   "op": "DNA",
+   "name": "DNA Varma 5G 300M",
+   "from": 24.95,
+   "to": 26.95,
+   "date": "2027-01-01"
+  },
+  {
+   "op": "DNA",
+   "name": "DNA Varma 5G 600M",
+   "from": 28.95,
+   "to": 40.9,
+   "date": "2027-01-01"
+  },
+  {
+   "op": "DNA",
+   "name": "DNA Rajaton 5G 100M",
+   "from": 28.9,
+   "to": 20.95,
+   "date": "2027-01-01"
+  },
+  {
+   "op": "DNA",
+   "name": "DNA Liikkuva laajakaista 5G 300M",
+   "from": 21.95,
+   "to": 20.95,
+   "date": "2027-01-01"
+  }
+ ],
  "seen": [
   "https://elisa.fi/yhtiotieto/uutishuone/tiedotteet/mobiiliverkoissa-vaihtui-valtakausi-kun-5g-ohitti-4g:n-j%C3%A4%C3%A4kiekko-l%C3%B6i-pelijulkaisut-datank%C3%A4yt%C3%B6n-huippup%C3%A4iviss%C3%A4/5912AE4D55789815/",
   "https://www.dna.fi/web/yrityksille/blogi/-/blogs/internetin-kolme-rinnakkaista-todellisuutta-haastavat-toisiaan-ja-hanta-joka-niiden-tietoturvaa-hallitsee",
